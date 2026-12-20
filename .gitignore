@@ -5,6 +5,7 @@
 *.kicad_prl
 *.kicad_pro.lck
 *.kicad_sch.lck
+*.kicad_pcb.lck
 
 # KiCad-generated backups and local editor history
 *-backups/
