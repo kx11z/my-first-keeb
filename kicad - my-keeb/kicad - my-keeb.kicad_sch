@@ -8366,7 +8366,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 181.61 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -8850,7 +8850,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 166.37 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -9035,7 +9035,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 250.19 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -9219,7 +9219,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 306.07 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -9299,7 +9299,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 82.55 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -9379,7 +9379,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 152.4 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -9459,7 +9459,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 334.01 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -9539,7 +9539,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 320.04 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -9902,7 +9902,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 166.37 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -9982,7 +9982,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 138.43 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -10270,7 +10270,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 208.28 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -10350,7 +10350,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 110.49 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -10430,7 +10430,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 110.49 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -10511,7 +10511,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 208.28 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -10591,7 +10591,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 96.52 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -10774,7 +10774,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 181.61 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -10854,7 +10854,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -10934,7 +10934,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 54.61 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -11118,7 +11118,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 320.04 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -11463,7 +11463,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 138.43 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -11751,7 +11751,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 236.22 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -11831,7 +11831,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 82.55 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -11912,7 +11912,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 236.22 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -12200,7 +12200,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 208.28 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -12488,7 +12488,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 250.19 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -12776,7 +12776,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 222.25 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -13168,7 +13168,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 124.46 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -13533,7 +13533,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 124.46 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -13973,7 +13973,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 181.61 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14261,7 +14261,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 138.43 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -14342,7 +14342,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 110.49 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -14422,7 +14422,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 208.28 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -14502,7 +14502,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 166.37 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -15385,7 +15385,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 194.31 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -15465,7 +15465,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 54.61 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -15857,7 +15857,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 292.1 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -16145,7 +16145,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 138.43 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -16225,7 +16225,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 82.55 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -16386,7 +16386,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 82.55 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -16570,7 +16570,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 68.58 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -17274,7 +17274,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 166.37 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -17459,7 +17459,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 96.52 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -17643,7 +17643,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
 			(at 496.57 265.176 0)
 			(hide yes)
 			(show_name no)
@@ -17732,7 +17732,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 152.4 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -17812,7 +17812,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 124.46 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -18100,7 +18100,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 264.16 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -18180,7 +18180,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 138.43 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -18260,7 +18260,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 320.04 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -18340,7 +18340,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 292.1 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -18420,7 +18420,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 306.07 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -18500,7 +18500,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 68.58 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -18580,7 +18580,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 292.1 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -18660,7 +18660,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 278.13 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -18844,7 +18844,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 236.22 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -19132,7 +19132,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 152.4 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -19628,7 +19628,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 306.07 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -19709,7 +19709,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 152.4 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -19789,7 +19789,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 54.61 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -20135,7 +20135,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 181.61 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -20215,7 +20215,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 264.16 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -20295,7 +20295,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 54.61 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -20895,7 +20895,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 250.19 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -21079,7 +21079,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 320.04 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -21159,7 +21159,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 250.19 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -21344,7 +21344,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 264.16 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -21424,7 +21424,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 334.01 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -21609,7 +21609,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 278.13 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -21793,7 +21793,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 54.61 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -22081,7 +22081,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 222.25 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -22161,7 +22161,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 222.25 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -22241,7 +22241,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 96.52 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -22634,7 +22634,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 194.31 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -22714,7 +22714,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 264.16 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -22794,7 +22794,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 124.46 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -22978,7 +22978,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 292.1 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -23058,7 +23058,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 194.31 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -23138,7 +23138,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 278.13 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -23634,7 +23634,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 194.31 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -23818,7 +23818,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 68.58 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -24002,7 +24002,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 96.52 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -24082,7 +24082,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 306.07 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -24163,7 +24163,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 68.58 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24323,7 +24323,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 334.01 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -24403,7 +24403,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 194.31 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -24483,7 +24483,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 68.58 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -24564,7 +24564,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 54.61 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -24748,7 +24748,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 292.1 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -24828,7 +24828,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 236.22 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -25012,7 +25012,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 110.49 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -25093,7 +25093,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 166.37 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -25277,7 +25277,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 194.31 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -25565,7 +25565,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 181.61 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -25749,7 +25749,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 82.55 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -26037,7 +26037,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 208.28 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -26191,7 +26191,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 152.4 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -26479,7 +26479,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 96.52 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -26559,7 +26559,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 278.13 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -26743,7 +26743,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 138.43 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -26823,7 +26823,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 320.04 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -27215,7 +27215,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 236.22 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -27399,7 +27399,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 264.16 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -27688,7 +27688,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 222.25 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -28080,7 +28080,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 124.46 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -28160,7 +28160,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 110.49 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -28552,7 +28552,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
 			(at 68.58 241.3 0)
 			(hide yes)
 			(show_name no)
