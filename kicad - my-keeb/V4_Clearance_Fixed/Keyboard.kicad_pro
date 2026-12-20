@@ -472,7 +472,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "RGB_Keyboard_v2.kicad_pro",
+    "filename": "Keyboard.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -627,8 +627,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "RGB_Keyboard_v2.kicad_sch",
-        "name": "RGB_Keyboard_v2",
+        "filename": "Keyboard.kicad_sch",
+        "name": "Keyboard",
         "uuid": "e1d8d0dd-3e0f-4c4b-8a1f-14c8b9b6713e"
       }
     ],
